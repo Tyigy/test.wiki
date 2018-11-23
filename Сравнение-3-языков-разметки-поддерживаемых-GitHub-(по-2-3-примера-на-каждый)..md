@@ -1,1 +1,1 @@
-https://www.google.ru/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjPpY2R8uneAhVC6CwKHd5QDLcQjRx6BAgBEAU&url=https%3A%2F%2Fbipbap.ru%2Fkrasivye-kartinki%2Fkrasivye-kartinki-horoshego-kachestva-37-foto.html&psig=AOvVaw1q88lntHeiwVLjidOWyrTN&ust=1543041082029489
+![](https://bipbap.ru/wp-content/uploads/2017/10/0_8eb56_842bba74_XL-640x400.jpg)
