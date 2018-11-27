@@ -1,0 +1,3 @@
+* [LeakCanary](https://github.com/square/leakcanary) - библиотека для выявления утечек памяти под Android и Java.
+* [Data Sharing](https://github.com/jtleek/datasharing) - руководство от профессионального статистика Джеффа Лика (Jeff Leek) по грамотному оформлению данных.
+* [Pydicom](https://github.com/pydicom/pydicom) - библиотека для Python, для работы с медицинскими изображениями. Приведены различные примеры чтения, записи, изменения изображений формата dicom, решение различных ошибок и т.п.
